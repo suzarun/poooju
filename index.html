@@ -1,63 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-key="rose">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords"
-        content="pooja, pooju,puju, love, first love, one sided love, love you forever, moon, my moon, book, book opening, my book">
-    <meta name="description" content="Rose for you my love.">
-    <meta property="og:image" content="./assets/rose.png" />
-    <link rel="icon" href="./heart-icons/red-heart-32.png" type="image/png">
-    <title>Rose for Pooju</title>
-    <link href="https://fonts.font.im/css?family=Sacramento" rel="stylesheet">
-    <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rose for Pooju | For your smile</title>
+<meta name="description" content="A seed that needs watering. Hold the button until the rose opens, find who is inside it, and press it until it has said I love you 9000 times.">
+<meta name="author" content="Arun Neupane">
+<meta name="robots" content="index, follow, noimageindex, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://poooju.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="For your smile">
+<meta property="og:title" content="Rose for Pooju | For your smile">
+<meta property="og:description" content="A seed that needs watering. Hold the button until the rose opens, find who is inside it, and press it until it has said I love you 9000 times.">
+<meta property="og:url" content="https://poooju.vercel.app/">
+<meta property="og:image" content="https://poooju.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A big open rose in a green garden under a morning sun">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rose for Pooju | For your smile">
+<meta name="twitter:description" content="A seed that needs watering. Hold the button until the rose opens, find who is inside it, and press it until it has said I love you 9000 times.">
+<meta name="twitter:image" content="https://poooju.vercel.app/og.jpg">
+<meta name="twitter:image:alt" content="A big open rose in a green garden under a morning sun">
+<meta name="theme-color" content="#ffd0a6">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/kalam.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://poooju.vercel.app/","url":"https://poooju.vercel.app/","name":"Rose for Pooju | For your smile","description":"A seed that needs watering. Hold the button until the rose opens, find who is inside it, and press it until it has said I love you 9000 times.","inLanguage":"en","dateModified":"2026-12-31","primaryImageOfPage":{"@type":"ImageObject","url":"https://poooju.vercel.app/og.jpg","width":1200,"height":630},"author":{"@id":"https://poooju.vercel.app/#arun"},"mainEntity":{"@id":"https://poooju.vercel.app/#work"}},{"@type":"CreativeWork","@id":"https://poooju.vercel.app/#work","name":"For your smile","description":"A seed that needs watering. Hold the button until the rose opens, find who is inside it, and press it until it has said I love you 9000 times.","url":"https://poooju.vercel.app/","image":"https://poooju.vercel.app/og.jpg","genre":"Interactive love page","isAccessibleForFree":true,"creator":{"@id":"https://poooju.vercel.app/#arun"}},{"@type":"Person","@id":"https://poooju.vercel.app/#arun","name":"Arun Neupane"}]}</script>
+<script type="module" src="script.js"></script>
 </head>
-
 <body>
-    <audio src="./music/dandelions.mp3" loop></audio>
-    <div class="container">
-        <div class="letter">
-            <h1 id="text">Your smile is as beautiful as rose, I hope you can always smile. (✿◡w◡)</h1>
-        </div>
-        <div class="rose">
-            <img src="./assets/pooju.jpg" alt="Pooju" class="image">
-            <div class="rose-after-class">
-                <div class="flower">
-                    <div class="petal"></div>
-                    <div class="petal"></div>
-                    <div class="petal"></div>
-                    <div class="petal"></div>
-                    <div class="petal"></div>
-                </div>
-                <div class="leaf">
-                    <div class="stem"></div>
-                    <div class="leafs"></div>
-                    <div class="leafs"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <script>
-        let playing = false;
-        const audio = document.querySelector("audio");
-        audio.currentTime = 49.5;
-        const text = document.getElementById("text");
-        const text1 = "Your smile is as beautiful as rose, I hope you can always smile, Meri Pukuu (✿◡w◡)";
-        const text2 = "I love you , I love you , I love you , I love you , I love you 9000 ξξ(∵◕◡◕∵)ξξ";
-
-        document.querySelector(".rose-after-class").addEventListener("click", () => {
-            document.querySelector(".rose-after-class").classList.toggle("rose-after");
-            document.querySelector(".image").classList.toggle("show");
-            document.querySelector(".rose").classList.toggle("rose-container");
-            document.querySelectorAll(".leafs").forEach(leaf => leaf.classList.toggle("dead"));
-            document.querySelectorAll(".petal").forEach(leaf => leaf.classList.toggle("dead-petal"));
-            document.querySelector(".stem").classList.toggle("gray");
-            playing = !playing;
-            playing ? audio.play() : audio.pause();
-            playing ? text.textContent = text2 : text.textContent = text1;
-        });
-    </script>
+<main class="stage">
+  <svg class="garden" viewBox="0 0 400 760" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <circle class="sun" cx="310" cy="0" r="46" fill="#ffe27a"/>
+    <path d="M-900 560Q-300 400 100 520T1300 470V760H-900Z" fill="#a9d98a"/><path d="M-900 610Q-200 520 260 590T1300 560V760H-900Z" fill="#7cc06a"/>
+    <g class="tufts"></g><path d="M-900 668Q200 640 1300 668V760H-900Z" fill="#6b3f2a"/><path d="M-900 668Q200 640 1300 668V682Q200 654 -900 682Z" fill="#4f9a4a"/>
+    <path class="stem" fill="none" stroke="#2f7d3b" stroke-width="9" stroke-linecap="round"/><g class="leaf l1"><path d="M0 0C20 -34 66 -34 84 -8C62 16 22 18 0 0Z" fill="#3f9a4a"/><path d="M4 -1Q40 -12 74 -8" stroke="#2f7d3b" stroke-width="2.5" fill="none"/></g><g class="leaf l2"><path d="M0 0C-20 -34 -66 -34 -84 -8C-62 16 -22 18 0 0Z" fill="#4fae57"/><path d="M-4 -1Q-40 -12 -74 -8" stroke="#2f7d3b" stroke-width="2.5" fill="none"/></g>
+    <g class="rose"><g class="back"></g><g class="pic"><clipPath id="round"><circle r="70"/></clipPath><circle r="74" fill="#ffd9d0"/><image href="assets/her.webp" x="-70" y="-70" width="140" height="140" clip-path="url(#round)"/></g><g class="front"></g><path class="cup" d="M-20 6Q0 30 20 6Q10 40 0 40Q-10 40 -20 6Z" fill="#3f9a4a"/></g>
+  </svg>
+  <header class="top"><h1>For your smile</h1><p class="msg" role="status">There is a seed here. Hold the button to water it.</p></header>
+  <button type="button" class="tap" hidden aria-label="The rose. Press it and it says I love you."></button>
+  <div class="foot"><p class="count" hidden><b>0</b> of 9000</p><button type="button" class="pill water">Hold to water</button></div>
+</main>
+<noscript><p style="position:fixed;inset:auto 0 0;padding:1rem;text-align:center;background:#fff6f0;color:#4b0d22;z-index:99">This page needs JavaScript to move. The short version: I love you.</p></noscript>
 </body>
-
 </html>
